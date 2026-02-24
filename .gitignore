@@ -5,6 +5,11 @@ build/
 dist/
 wheels/
 *.egg-info
+2_Submission Input Data
+
+#Folders
+
 
 # Virtual environments
 .venv
+.env

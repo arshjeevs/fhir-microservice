@@ -7,7 +7,11 @@ requires-python = ">=3.12"
 dependencies = [
     "docling>=2.74.0",
     "fastapi>=0.132.0",
+    "groq>=1.0.0",
+    "openpyxl>=3.1.5",
+    "pandas>=2.3.3",
     "pydantic>=2.12.5",
+    "python-dotenv>=1.2.1",
     "python-multipart>=0.0.22",
     "uvicorn>=0.41.0",
 ]

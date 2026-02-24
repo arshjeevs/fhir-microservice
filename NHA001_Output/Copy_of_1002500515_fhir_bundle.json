@@ -1,0 +1,1047 @@
+{
+    "resourceType": "Bundle",
+    "id": "294fc440-e9bc-44da-ac5a-a1ce1f2f572c",
+    "type": "collection",
+    "timestamp": "2026-02-24T08:53:37.073248+00:00",
+    "entry": [
+        {
+            "fullUrl": "urn:uuid:e4516a66-0a88-4541-bc33-cfe18bad21e0",
+            "resource": {
+                "resourceType": "Patient",
+                "id": "e4516a66-0a88-4541-bc33-cfe18bad21e0",
+                "text": {
+                    "status": "generated",
+                    "div": "<div xmlns='http://www.w3.org/1999/xhtml'><p>MR.</p></div>"
+                },
+                "name": [
+                    {
+                        "text": "MR."
+                    }
+                ],
+                "identifier": [
+                    {
+                        "value": "/1181"
+                    }
+                ]
+            }
+        },
+        {
+            "fullUrl": "urn:uuid:e00be189-469c-48e1-ba0f-9bcd955fb56e",
+            "resource": {
+                "resourceType": "Observation",
+                "id": "e00be189-469c-48e1-ba0f-9bcd955fb56e",
+                "text": {
+                    "status": "generated",
+                    "div": "<div xmlns='http://www.w3.org/1999/xhtml'><p>WBC: 5.03 10*3/uL</p></div>"
+                },
+                "status": "final",
+                "subject": {
+                    "reference": "urn:uuid:e4516a66-0a88-4541-bc33-cfe18bad21e0"
+                },
+                "code": {
+                    "text": "WBC"
+                },
+                "effectiveDateTime": "2026-02-24T08:53:37.073248+00:00",
+                "performer": [
+                    {
+                        "display": "Clinical Laboratory"
+                    }
+                ],
+                "valueString": "5.03 10*3/uL",
+                "referenceRange": [
+                    {
+                        "text": "4.00-10.00"
+                    }
+                ]
+            }
+        },
+        {
+            "fullUrl": "urn:uuid:87b21266-e0ec-40b9-82e2-afb007a28edc",
+            "resource": {
+                "resourceType": "Observation",
+                "id": "87b21266-e0ec-40b9-82e2-afb007a28edc",
+                "text": {
+                    "status": "generated",
+                    "div": "<div xmlns='http://www.w3.org/1999/xhtml'><p>Neul: 2.88 10^3/uL</p></div>"
+                },
+                "status": "final",
+                "subject": {
+                    "reference": "urn:uuid:e4516a66-0a88-4541-bc33-cfe18bad21e0"
+                },
+                "code": {
+                    "text": "Neul"
+                },
+                "effectiveDateTime": "2026-02-24T08:53:37.073248+00:00",
+                "performer": [
+                    {
+                        "display": "Clinical Laboratory"
+                    }
+                ],
+                "valueString": "2.88 10^3/uL",
+                "referenceRange": [
+                    {
+                        "text": "2.00-7.00"
+                    }
+                ]
+            }
+        },
+        {
+            "fullUrl": "urn:uuid:53f97eeb-9ac8-43d2-a9d3-c29752f16373",
+            "resource": {
+                "resourceType": "Observation",
+                "id": "53f97eeb-9ac8-43d2-a9d3-c29752f16373",
+                "text": {
+                    "status": "generated",
+                    "div": "<div xmlns='http://www.w3.org/1999/xhtml'><p>Lym: 1.77 10^3/uL</p></div>"
+                },
+                "status": "final",
+                "subject": {
+                    "reference": "urn:uuid:e4516a66-0a88-4541-bc33-cfe18bad21e0"
+                },
+                "code": {
+                    "text": "Lym"
+                },
+                "effectiveDateTime": "2026-02-24T08:53:37.073248+00:00",
+                "performer": [
+                    {
+                        "display": "Clinical Laboratory"
+                    }
+                ],
+                "valueString": "1.77 10^3/uL",
+                "referenceRange": [
+                    {
+                        "text": "0.80-4.00"
+                    }
+                ]
+            }
+        },
+        {
+            "fullUrl": "urn:uuid:32152835-b129-4f87-9b49-ebfdb353f308",
+            "resource": {
+                "resourceType": "Observation",
+                "id": "32152835-b129-4f87-9b49-ebfdb353f308",
+                "text": {
+                    "status": "generated",
+                    "div": "<div xmlns='http://www.w3.org/1999/xhtml'><p>Mont: 0.36 10^3/uL</p></div>"
+                },
+                "status": "final",
+                "subject": {
+                    "reference": "urn:uuid:e4516a66-0a88-4541-bc33-cfe18bad21e0"
+                },
+                "code": {
+                    "text": "Mont"
+                },
+                "effectiveDateTime": "2026-02-24T08:53:37.073248+00:00",
+                "performer": [
+                    {
+                        "display": "Clinical Laboratory"
+                    }
+                ],
+                "valueString": "0.36 10^3/uL",
+                "referenceRange": [
+                    {
+                        "text": "0.12-1.20"
+                    }
+                ]
+            }
+        },
+        {
+            "fullUrl": "urn:uuid:66568f2a-b7b9-42cf-9d0b-fde6964e91ab",
+            "resource": {
+                "resourceType": "Observation",
+                "id": "66568f2a-b7b9-42cf-9d0b-fde6964e91ab",
+                "text": {
+                    "status": "generated",
+                    "div": "<div xmlns='http://www.w3.org/1999/xhtml'><p>Eos: 0.02 10^3/UL</p></div>"
+                },
+                "status": "final",
+                "subject": {
+                    "reference": "urn:uuid:e4516a66-0a88-4541-bc33-cfe18bad21e0"
+                },
+                "code": {
+                    "text": "Eos"
+                },
+                "effectiveDateTime": "2026-02-24T08:53:37.073248+00:00",
+                "performer": [
+                    {
+                        "display": "Clinical Laboratory"
+                    }
+                ],
+                "valueString": "0.02 10^3/UL",
+                "referenceRange": [
+                    {
+                        "text": "0.02-0.50"
+                    }
+                ]
+            }
+        },
+        {
+            "fullUrl": "urn:uuid:9465710f-c543-4265-b3c1-db89e4acc7b3",
+            "resource": {
+                "resourceType": "Observation",
+                "id": "9465710f-c543-4265-b3c1-db89e4acc7b3",
+                "text": {
+                    "status": "generated",
+                    "div": "<div xmlns='http://www.w3.org/1999/xhtml'><p>Bas#: 0.00 103/uL</p></div>"
+                },
+                "status": "final",
+                "subject": {
+                    "reference": "urn:uuid:e4516a66-0a88-4541-bc33-cfe18bad21e0"
+                },
+                "code": {
+                    "text": "Bas#"
+                },
+                "effectiveDateTime": "2026-02-24T08:53:37.073248+00:00",
+                "performer": [
+                    {
+                        "display": "Clinical Laboratory"
+                    }
+                ],
+                "valueString": "0.00 103/uL",
+                "referenceRange": [
+                    {
+                        "text": "0.00-0.10"
+                    }
+                ]
+            }
+        },
+        {
+            "fullUrl": "urn:uuid:c632329f-6e7d-48f1-82da-968f35333310",
+            "resource": {
+                "resourceType": "Observation",
+                "id": "c632329f-6e7d-48f1-82da-968f35333310",
+                "text": {
+                    "status": "generated",
+                    "div": "<div xmlns='http://www.w3.org/1999/xhtml'><p>Neu%: 57.1 %</p></div>"
+                },
+                "status": "final",
+                "subject": {
+                    "reference": "urn:uuid:e4516a66-0a88-4541-bc33-cfe18bad21e0"
+                },
+                "code": {
+                    "text": "Neu%"
+                },
+                "effectiveDateTime": "2026-02-24T08:53:37.073248+00:00",
+                "performer": [
+                    {
+                        "display": "Clinical Laboratory"
+                    }
+                ],
+                "valueString": "57.1 %",
+                "referenceRange": [
+                    {
+                        "text": "50.0-70.0"
+                    }
+                ]
+            }
+        },
+        {
+            "fullUrl": "urn:uuid:81b2d0e7-f8c5-4940-86dd-ea146664d6b7",
+            "resource": {
+                "resourceType": "Observation",
+                "id": "81b2d0e7-f8c5-4940-86dd-ea146664d6b7",
+                "text": {
+                    "status": "generated",
+                    "div": "<div xmlns='http://www.w3.org/1999/xhtml'><p>Lym%: 35.2 %</p></div>"
+                },
+                "status": "final",
+                "subject": {
+                    "reference": "urn:uuid:e4516a66-0a88-4541-bc33-cfe18bad21e0"
+                },
+                "code": {
+                    "text": "Lym%"
+                },
+                "effectiveDateTime": "2026-02-24T08:53:37.073248+00:00",
+                "performer": [
+                    {
+                        "display": "Clinical Laboratory"
+                    }
+                ],
+                "valueString": "35.2 %",
+                "referenceRange": [
+                    {
+                        "text": "20.0-40.0"
+                    }
+                ]
+            }
+        },
+        {
+            "fullUrl": "urn:uuid:1b150d16-094b-4c85-9000-1e0512032048",
+            "resource": {
+                "resourceType": "Observation",
+                "id": "1b150d16-094b-4c85-9000-1e0512032048",
+                "text": {
+                    "status": "generated",
+                    "div": "<div xmlns='http://www.w3.org/1999/xhtml'><p>Man%: 7.2 %</p></div>"
+                },
+                "status": "final",
+                "subject": {
+                    "reference": "urn:uuid:e4516a66-0a88-4541-bc33-cfe18bad21e0"
+                },
+                "code": {
+                    "text": "Man%"
+                },
+                "effectiveDateTime": "2026-02-24T08:53:37.073248+00:00",
+                "performer": [
+                    {
+                        "display": "Clinical Laboratory"
+                    }
+                ],
+                "valueString": "7.2 %",
+                "referenceRange": [
+                    {
+                        "text": "3.0-12.0"
+                    }
+                ]
+            }
+        },
+        {
+            "fullUrl": "urn:uuid:a4a32015-ea13-4532-bc7b-62dd62ce9aae",
+            "resource": {
+                "resourceType": "Observation",
+                "id": "a4a32015-ea13-4532-bc7b-62dd62ce9aae",
+                "text": {
+                    "status": "generated",
+                    "div": "<div xmlns='http://www.w3.org/1999/xhtml'><p>Eos%: 0.5 %</p></div>"
+                },
+                "status": "final",
+                "subject": {
+                    "reference": "urn:uuid:e4516a66-0a88-4541-bc33-cfe18bad21e0"
+                },
+                "code": {
+                    "text": "Eos%"
+                },
+                "effectiveDateTime": "2026-02-24T08:53:37.073248+00:00",
+                "performer": [
+                    {
+                        "display": "Clinical Laboratory"
+                    }
+                ],
+                "valueString": "0.5 %",
+                "referenceRange": [
+                    {
+                        "text": "0.5-5.0"
+                    }
+                ]
+            }
+        },
+        {
+            "fullUrl": "urn:uuid:34a4463f-ad87-412b-b0a8-f2819acbdf46",
+            "resource": {
+                "resourceType": "Observation",
+                "id": "34a4463f-ad87-412b-b0a8-f2819acbdf46",
+                "text": {
+                    "status": "generated",
+                    "div": "<div xmlns='http://www.w3.org/1999/xhtml'><p>Bas%: 0.0 %</p></div>"
+                },
+                "status": "final",
+                "subject": {
+                    "reference": "urn:uuid:e4516a66-0a88-4541-bc33-cfe18bad21e0"
+                },
+                "code": {
+                    "text": "Bas%"
+                },
+                "effectiveDateTime": "2026-02-24T08:53:37.073248+00:00",
+                "performer": [
+                    {
+                        "display": "Clinical Laboratory"
+                    }
+                ],
+                "valueString": "0.0 %",
+                "referenceRange": [
+                    {
+                        "text": "0.0-1.0"
+                    }
+                ]
+            }
+        },
+        {
+            "fullUrl": "urn:uuid:93120e33-9c98-4c15-b49a-66bba4b9f93a",
+            "resource": {
+                "resourceType": "Observation",
+                "id": "93120e33-9c98-4c15-b49a-66bba4b9f93a",
+                "text": {
+                    "status": "generated",
+                    "div": "<div xmlns='http://www.w3.org/1999/xhtml'><p>RBC: 4.17 10^6/uL</p></div>"
+                },
+                "status": "final",
+                "subject": {
+                    "reference": "urn:uuid:e4516a66-0a88-4541-bc33-cfe18bad21e0"
+                },
+                "code": {
+                    "text": "RBC"
+                },
+                "effectiveDateTime": "2026-02-24T08:53:37.073248+00:00",
+                "performer": [
+                    {
+                        "display": "Clinical Laboratory"
+                    }
+                ],
+                "valueString": "4.17 10^6/uL",
+                "referenceRange": [
+                    {
+                        "text": "4.00-6.20"
+                    }
+                ]
+            }
+        },
+        {
+            "fullUrl": "urn:uuid:d7fd2f0d-7381-462f-aa8f-f44004bbf8ae",
+            "resource": {
+                "resourceType": "Observation",
+                "id": "d7fd2f0d-7381-462f-aa8f-f44004bbf8ae",
+                "text": {
+                    "status": "generated",
+                    "div": "<div xmlns='http://www.w3.org/1999/xhtml'><p>HGB: 11.4 g/dL</p></div>"
+                },
+                "status": "final",
+                "subject": {
+                    "reference": "urn:uuid:e4516a66-0a88-4541-bc33-cfe18bad21e0"
+                },
+                "code": {
+                    "text": "HGB"
+                },
+                "effectiveDateTime": "2026-02-24T08:53:37.073248+00:00",
+                "performer": [
+                    {
+                        "display": "Clinical Laboratory"
+                    }
+                ],
+                "valueString": "11.4 g/dL",
+                "referenceRange": [
+                    {
+                        "text": "12.0-16.0"
+                    }
+                ]
+            }
+        },
+        {
+            "fullUrl": "urn:uuid:0ad8fb1c-37a1-4f0d-88ff-0cc368a025c5",
+            "resource": {
+                "resourceType": "Observation",
+                "id": "0ad8fb1c-37a1-4f0d-88ff-0cc368a025c5",
+                "text": {
+                    "status": "generated",
+                    "div": "<div xmlns='http://www.w3.org/1999/xhtml'><p>HCT: 36.2 %</p></div>"
+                },
+                "status": "final",
+                "subject": {
+                    "reference": "urn:uuid:e4516a66-0a88-4541-bc33-cfe18bad21e0"
+                },
+                "code": {
+                    "text": "HCT"
+                },
+                "effectiveDateTime": "2026-02-24T08:53:37.073248+00:00",
+                "performer": [
+                    {
+                        "display": "Clinical Laboratory"
+                    }
+                ],
+                "valueString": "36.2 %",
+                "referenceRange": [
+                    {
+                        "text": "40.0-54.0"
+                    }
+                ]
+            }
+        },
+        {
+            "fullUrl": "urn:uuid:859968e6-a595-4a44-9a7e-e81225e97656",
+            "resource": {
+                "resourceType": "Observation",
+                "id": "859968e6-a595-4a44-9a7e-e81225e97656",
+                "text": {
+                    "status": "generated",
+                    "div": "<div xmlns='http://www.w3.org/1999/xhtml'><p>MCV: 86.9</p></div>"
+                },
+                "status": "final",
+                "subject": {
+                    "reference": "urn:uuid:e4516a66-0a88-4541-bc33-cfe18bad21e0"
+                },
+                "code": {
+                    "text": "MCV"
+                },
+                "effectiveDateTime": "2026-02-24T08:53:37.073248+00:00",
+                "performer": [
+                    {
+                        "display": "Clinical Laboratory"
+                    }
+                ],
+                "valueString": "86.9",
+                "referenceRange": [
+                    {
+                        "text": "80.0-100.0"
+                    }
+                ]
+            }
+        },
+        {
+            "fullUrl": "urn:uuid:800c9d5e-3346-44c3-bc00-33a6f041821e",
+            "resource": {
+                "resourceType": "Observation",
+                "id": "800c9d5e-3346-44c3-bc00-33a6f041821e",
+                "text": {
+                    "status": "generated",
+                    "div": "<div xmlns='http://www.w3.org/1999/xhtml'><p>MCH: 27.3 pg</p></div>"
+                },
+                "status": "final",
+                "subject": {
+                    "reference": "urn:uuid:e4516a66-0a88-4541-bc33-cfe18bad21e0"
+                },
+                "code": {
+                    "text": "MCH"
+                },
+                "effectiveDateTime": "2026-02-24T08:53:37.073248+00:00",
+                "performer": [
+                    {
+                        "display": "Clinical Laboratory"
+                    }
+                ],
+                "valueString": "27.3 pg",
+                "referenceRange": [
+                    {
+                        "text": "27.0-34.0"
+                    }
+                ]
+            }
+        },
+        {
+            "fullUrl": "urn:uuid:f8d623c5-66e4-4063-9744-f76b2c368549",
+            "resource": {
+                "resourceType": "Observation",
+                "id": "f8d623c5-66e4-4063-9744-f76b2c368549",
+                "text": {
+                    "status": "generated",
+                    "div": "<div xmlns='http://www.w3.org/1999/xhtml'><p>MCHC: 31.4 g/dL</p></div>"
+                },
+                "status": "final",
+                "subject": {
+                    "reference": "urn:uuid:e4516a66-0a88-4541-bc33-cfe18bad21e0"
+                },
+                "code": {
+                    "text": "MCHC"
+                },
+                "effectiveDateTime": "2026-02-24T08:53:37.073248+00:00",
+                "performer": [
+                    {
+                        "display": "Clinical Laboratory"
+                    }
+                ],
+                "valueString": "31.4 g/dL",
+                "referenceRange": [
+                    {
+                        "text": "32.0-36.0"
+                    }
+                ]
+            }
+        },
+        {
+            "fullUrl": "urn:uuid:d3c9adee-4d22-43b4-a37b-de3db8fd9bfa",
+            "resource": {
+                "resourceType": "Observation",
+                "id": "d3c9adee-4d22-43b4-a37b-de3db8fd9bfa",
+                "text": {
+                    "status": "generated",
+                    "div": "<div xmlns='http://www.w3.org/1999/xhtml'><p>RDW-CV: 15.6 %</p></div>"
+                },
+                "status": "final",
+                "subject": {
+                    "reference": "urn:uuid:e4516a66-0a88-4541-bc33-cfe18bad21e0"
+                },
+                "code": {
+                    "text": "RDW-CV"
+                },
+                "effectiveDateTime": "2026-02-24T08:53:37.073248+00:00",
+                "performer": [
+                    {
+                        "display": "Clinical Laboratory"
+                    }
+                ],
+                "valueString": "15.6 %",
+                "referenceRange": [
+                    {
+                        "text": "11.0-16.0"
+                    }
+                ]
+            }
+        },
+        {
+            "fullUrl": "urn:uuid:c3fac88d-ed3f-494f-a626-56c6731bbfe6",
+            "resource": {
+                "resourceType": "Observation",
+                "id": "c3fac88d-ed3f-494f-a626-56c6731bbfe6",
+                "text": {
+                    "status": "generated",
+                    "div": "<div xmlns='http://www.w3.org/1999/xhtml'><p>RDW-SD: 50.1 fL</p></div>"
+                },
+                "status": "final",
+                "subject": {
+                    "reference": "urn:uuid:e4516a66-0a88-4541-bc33-cfe18bad21e0"
+                },
+                "code": {
+                    "text": "RDW-SD"
+                },
+                "effectiveDateTime": "2026-02-24T08:53:37.073248+00:00",
+                "performer": [
+                    {
+                        "display": "Clinical Laboratory"
+                    }
+                ],
+                "valueString": "50.1 fL",
+                "referenceRange": [
+                    {
+                        "text": "35.0-56.0"
+                    }
+                ]
+            }
+        },
+        {
+            "fullUrl": "urn:uuid:28a9be52-e7ea-46f8-9f50-30ed44781d0c",
+            "resource": {
+                "resourceType": "Observation",
+                "id": "28a9be52-e7ea-46f8-9f50-30ed44781d0c",
+                "text": {
+                    "status": "generated",
+                    "div": "<div xmlns='http://www.w3.org/1999/xhtml'><p>PLT: 132 10^3/ul</p></div>"
+                },
+                "status": "final",
+                "subject": {
+                    "reference": "urn:uuid:e4516a66-0a88-4541-bc33-cfe18bad21e0"
+                },
+                "code": {
+                    "text": "PLT"
+                },
+                "effectiveDateTime": "2026-02-24T08:53:37.073248+00:00",
+                "performer": [
+                    {
+                        "display": "Clinical Laboratory"
+                    }
+                ],
+                "valueString": "132 10^3/ul",
+                "referenceRange": [
+                    {
+                        "text": "100-400"
+                    }
+                ]
+            }
+        },
+        {
+            "fullUrl": "urn:uuid:8d832414-a63b-4974-ad5d-02f1b9bd4628",
+            "resource": {
+                "resourceType": "Observation",
+                "id": "8d832414-a63b-4974-ad5d-02f1b9bd4628",
+                "text": {
+                    "status": "generated",
+                    "div": "<div xmlns='http://www.w3.org/1999/xhtml'><p>MPV: 9.5 L</p></div>"
+                },
+                "status": "final",
+                "subject": {
+                    "reference": "urn:uuid:e4516a66-0a88-4541-bc33-cfe18bad21e0"
+                },
+                "code": {
+                    "text": "MPV"
+                },
+                "effectiveDateTime": "2026-02-24T08:53:37.073248+00:00",
+                "performer": [
+                    {
+                        "display": "Clinical Laboratory"
+                    }
+                ],
+                "valueString": "9.5 L",
+                "referenceRange": [
+                    {
+                        "text": "6.5-12.0"
+                    }
+                ]
+            }
+        },
+        {
+            "fullUrl": "urn:uuid:0b344f01-f450-47e8-910f-577ab916e608",
+            "resource": {
+                "resourceType": "Observation",
+                "id": "0b344f01-f450-47e8-910f-577ab916e608",
+                "text": {
+                    "status": "generated",
+                    "div": "<div xmlns='http://www.w3.org/1999/xhtml'><p>PDW: 15.8</p></div>"
+                },
+                "status": "final",
+                "subject": {
+                    "reference": "urn:uuid:e4516a66-0a88-4541-bc33-cfe18bad21e0"
+                },
+                "code": {
+                    "text": "PDW"
+                },
+                "effectiveDateTime": "2026-02-24T08:53:37.073248+00:00",
+                "performer": [
+                    {
+                        "display": "Clinical Laboratory"
+                    }
+                ],
+                "valueString": "15.8",
+                "referenceRange": [
+                    {
+                        "text": "-06-17.0"
+                    }
+                ]
+            }
+        },
+        {
+            "fullUrl": "urn:uuid:024c0450-a94c-44d4-acbf-503d48f8f37f",
+            "resource": {
+                "resourceType": "Observation",
+                "id": "024c0450-a94c-44d4-acbf-503d48f8f37f",
+                "text": {
+                    "status": "generated",
+                    "div": "<div xmlns='http://www.w3.org/1999/xhtml'><p>PCT: 0.126 %</p></div>"
+                },
+                "status": "final",
+                "subject": {
+                    "reference": "urn:uuid:e4516a66-0a88-4541-bc33-cfe18bad21e0"
+                },
+                "code": {
+                    "text": "PCT"
+                },
+                "effectiveDateTime": "2026-02-24T08:53:37.073248+00:00",
+                "performer": [
+                    {
+                        "display": "Clinical Laboratory"
+                    }
+                ],
+                "valueString": "0.126 %",
+                "referenceRange": [
+                    {
+                        "text": "0.108-0.282"
+                    }
+                ]
+            }
+        },
+        {
+            "fullUrl": "urn:uuid:85199517-a5de-46db-8abd-57abcbc34765",
+            "resource": {
+                "resourceType": "Observation",
+                "id": "85199517-a5de-46db-8abd-57abcbc34765",
+                "text": {
+                    "status": "generated",
+                    "div": "<div xmlns='http://www.w3.org/1999/xhtml'><p>P-LCC: 31 10^3/uL</p></div>"
+                },
+                "status": "final",
+                "subject": {
+                    "reference": "urn:uuid:e4516a66-0a88-4541-bc33-cfe18bad21e0"
+                },
+                "code": {
+                    "text": "P-LCC"
+                },
+                "effectiveDateTime": "2026-02-24T08:53:37.073248+00:00",
+                "performer": [
+                    {
+                        "display": "Clinical Laboratory"
+                    }
+                ],
+                "valueString": "31 10^3/uL",
+                "referenceRange": [
+                    {
+                        "text": "30-08"
+                    }
+                ]
+            }
+        },
+        {
+            "fullUrl": "urn:uuid:b9d3275c-517d-4dd1-8e45-f87c879828f8",
+            "resource": {
+                "resourceType": "Observation",
+                "id": "b9d3275c-517d-4dd1-8e45-f87c879828f8",
+                "text": {
+                    "status": "generated",
+                    "div": "<div xmlns='http://www.w3.org/1999/xhtml'><p>P-LCR: 23.7 % 109/L</p></div>"
+                },
+                "status": "final",
+                "subject": {
+                    "reference": "urn:uuid:e4516a66-0a88-4541-bc33-cfe18bad21e0"
+                },
+                "code": {
+                    "text": "P-LCR"
+                },
+                "effectiveDateTime": "2026-02-24T08:53:37.073248+00:00",
+                "performer": [
+                    {
+                        "display": "Clinical Laboratory"
+                    }
+                ],
+                "valueString": "23.7 % 109/L",
+                "referenceRange": [
+                    {
+                        "text": "11.0-45.0"
+                    }
+                ]
+            }
+        },
+        {
+            "fullUrl": "urn:uuid:03a0ccf0-0c87-4df2-acd0-1d067cb0f07e",
+            "resource": {
+                "resourceType": "Observation",
+                "id": "03a0ccf0-0c87-4df2-acd0-1d067cb0f07e",
+                "text": {
+                    "status": "generated",
+                    "div": "<div xmlns='http://www.w3.org/1999/xhtml'><p>B.Urea: 273.6</p></div>"
+                },
+                "status": "final",
+                "subject": {
+                    "reference": "urn:uuid:e4516a66-0a88-4541-bc33-cfe18bad21e0"
+                },
+                "code": {
+                    "text": "B.Urea"
+                },
+                "effectiveDateTime": "2026-02-24T08:53:37.073248+00:00",
+                "performer": [
+                    {
+                        "display": "Clinical Laboratory"
+                    }
+                ],
+                "valueString": "273.6",
+                "referenceRange": [
+                    {
+                        "text": "13-45"
+                    }
+                ]
+            }
+        },
+        {
+            "fullUrl": "urn:uuid:bc16c939-85ed-4720-bd81-29019df3a416",
+            "resource": {
+                "resourceType": "Observation",
+                "id": "bc16c939-85ed-4720-bd81-29019df3a416",
+                "text": {
+                    "status": "generated",
+                    "div": "<div xmlns='http://www.w3.org/1999/xhtml'><p>BUN: 127.8</p></div>"
+                },
+                "status": "final",
+                "subject": {
+                    "reference": "urn:uuid:e4516a66-0a88-4541-bc33-cfe18bad21e0"
+                },
+                "code": {
+                    "text": "BUN"
+                },
+                "effectiveDateTime": "2026-02-24T08:53:37.073248+00:00",
+                "performer": [
+                    {
+                        "display": "Clinical Laboratory"
+                    }
+                ],
+                "valueString": "127.8",
+                "referenceRange": [
+                    {
+                        "text": "7.0-20.0"
+                    }
+                ]
+            }
+        },
+        {
+            "fullUrl": "urn:uuid:e0a9785d-5dbd-4625-beac-30932f280c4e",
+            "resource": {
+                "resourceType": "Observation",
+                "id": "e0a9785d-5dbd-4625-beac-30932f280c4e",
+                "text": {
+                    "status": "generated",
+                    "div": "<div xmlns='http://www.w3.org/1999/xhtml'><p>S.Creatinine: 8.91</p></div>"
+                },
+                "status": "final",
+                "subject": {
+                    "reference": "urn:uuid:e4516a66-0a88-4541-bc33-cfe18bad21e0"
+                },
+                "code": {
+                    "text": "S.Creatinine"
+                },
+                "effectiveDateTime": "2026-02-24T08:53:37.073248+00:00",
+                "performer": [
+                    {
+                        "display": "Clinical Laboratory"
+                    }
+                ],
+                "valueString": "8.91",
+                "referenceRange": [
+                    {
+                        "text": "0.5-1.4"
+                    }
+                ]
+            }
+        },
+        {
+            "fullUrl": "urn:uuid:5808ef3c-1473-4d89-b626-5078c9f7a587",
+            "resource": {
+                "resourceType": "Composition",
+                "id": "5808ef3c-1473-4d89-b626-5078c9f7a587",
+                "text": {
+                    "status": "generated",
+                    "div": "<div xmlns='http://www.w3.org/1999/xhtml'><h1>Diagnostic Report</h1></div>"
+                },
+                "status": "final",
+                "type": {
+                    "coding": [
+                        {
+                            "system": "http://snomed.info/sct",
+                            "code": "721981007",
+                            "display": "Diagnostic studies report"
+                        }
+                    ]
+                },
+                "subject": {
+                    "reference": "urn:uuid:e4516a66-0a88-4541-bc33-cfe18bad21e0"
+                },
+                "date": "2026-02-24T08:53:37.073248+00:00",
+                "title": "Diagnostic Report",
+                "author": [
+                    {
+                        "display": "Extracted via GenAI Microservice"
+                    }
+                ],
+                "section": [
+                    {
+                        "title": "Investigations",
+                        "code": {
+                            "coding": [
+                                {
+                                    "system": "http://snomed.info/sct",
+                                    "code": "371530004",
+                                    "display": "Clinical consultation report"
+                                }
+                            ]
+                        },
+                        "entry": [
+                            {
+                                "reference": "urn:uuid:e00be189-469c-48e1-ba0f-9bcd955fb56e"
+                            },
+                            {
+                                "reference": "urn:uuid:87b21266-e0ec-40b9-82e2-afb007a28edc"
+                            },
+                            {
+                                "reference": "urn:uuid:53f97eeb-9ac8-43d2-a9d3-c29752f16373"
+                            },
+                            {
+                                "reference": "urn:uuid:32152835-b129-4f87-9b49-ebfdb353f308"
+                            },
+                            {
+                                "reference": "urn:uuid:66568f2a-b7b9-42cf-9d0b-fde6964e91ab"
+                            },
+                            {
+                                "reference": "urn:uuid:9465710f-c543-4265-b3c1-db89e4acc7b3"
+                            },
+                            {
+                                "reference": "urn:uuid:c632329f-6e7d-48f1-82da-968f35333310"
+                            },
+                            {
+                                "reference": "urn:uuid:81b2d0e7-f8c5-4940-86dd-ea146664d6b7"
+                            },
+                            {
+                                "reference": "urn:uuid:1b150d16-094b-4c85-9000-1e0512032048"
+                            },
+                            {
+                                "reference": "urn:uuid:a4a32015-ea13-4532-bc7b-62dd62ce9aae"
+                            },
+                            {
+                                "reference": "urn:uuid:34a4463f-ad87-412b-b0a8-f2819acbdf46"
+                            },
+                            {
+                                "reference": "urn:uuid:93120e33-9c98-4c15-b49a-66bba4b9f93a"
+                            },
+                            {
+                                "reference": "urn:uuid:d7fd2f0d-7381-462f-aa8f-f44004bbf8ae"
+                            },
+                            {
+                                "reference": "urn:uuid:0ad8fb1c-37a1-4f0d-88ff-0cc368a025c5"
+                            },
+                            {
+                                "reference": "urn:uuid:859968e6-a595-4a44-9a7e-e81225e97656"
+                            },
+                            {
+                                "reference": "urn:uuid:800c9d5e-3346-44c3-bc00-33a6f041821e"
+                            },
+                            {
+                                "reference": "urn:uuid:f8d623c5-66e4-4063-9744-f76b2c368549"
+                            },
+                            {
+                                "reference": "urn:uuid:d3c9adee-4d22-43b4-a37b-de3db8fd9bfa"
+                            },
+                            {
+                                "reference": "urn:uuid:c3fac88d-ed3f-494f-a626-56c6731bbfe6"
+                            },
+                            {
+                                "reference": "urn:uuid:28a9be52-e7ea-46f8-9f50-30ed44781d0c"
+                            },
+                            {
+                                "reference": "urn:uuid:8d832414-a63b-4974-ad5d-02f1b9bd4628"
+                            },
+                            {
+                                "reference": "urn:uuid:0b344f01-f450-47e8-910f-577ab916e608"
+                            },
+                            {
+                                "reference": "urn:uuid:024c0450-a94c-44d4-acbf-503d48f8f37f"
+                            },
+                            {
+                                "reference": "urn:uuid:85199517-a5de-46db-8abd-57abcbc34765"
+                            },
+                            {
+                                "reference": "urn:uuid:b9d3275c-517d-4dd1-8e45-f87c879828f8"
+                            },
+                            {
+                                "reference": "urn:uuid:03a0ccf0-0c87-4df2-acd0-1d067cb0f07e"
+                            },
+                            {
+                                "reference": "urn:uuid:bc16c939-85ed-4720-bd81-29019df3a416"
+                            },
+                            {
+                                "reference": "urn:uuid:e0a9785d-5dbd-4625-beac-30932f280c4e"
+                            }
+                        ]
+                    }
+                ]
+            }
+        },
+        {
+            "fullUrl": "urn:uuid:c655c03b-cbde-4d71-af30-4f031b70ef46",
+            "resource": {
+                "resourceType": "Claim",
+                "id": "c655c03b-cbde-4d71-af30-4f031b70ef46",
+                "text": {
+                    "status": "generated",
+                    "div": "<div xmlns='http://www.w3.org/1999/xhtml'><p>Preauthorization Claim</p></div>"
+                },
+                "status": "active",
+                "type": {
+                    "coding": [
+                        {
+                            "system": "http://terminology.hl7.org/CodeSystem/claim-type",
+                            "code": "institutional",
+                            "display": "Institutional"
+                        }
+                    ]
+                },
+                "use": "preauthorization",
+                "patient": {
+                    "reference": "urn:uuid:e4516a66-0a88-4541-bc33-cfe18bad21e0"
+                },
+                "created": "2026-02-24T08:53:37.073248+00:00",
+                "provider": {
+                    "display": "Extracted Hospital Provider"
+                },
+                "priority": {
+                    "coding": [
+                        {
+                            "system": "http://terminology.hl7.org/CodeSystem/processpriority",
+                            "code": "normal",
+                            "display": "Normal"
+                        }
+                    ]
+                },
+                "insurance": [
+                    {
+                        "sequence": 1,
+                        "focal": true,
+                        "coverage": {
+                            "display": "Primary Insurance Coverage"
+                        }
+                    }
+                ]
+            }
+        }
+    ]
+}
