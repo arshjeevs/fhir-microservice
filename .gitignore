@@ -9,6 +9,9 @@ wheels/
 
 #Folders
 
+# Temporary uploads and processing artifacts
+temp_uploads/*.pdf
+temp_uploads/markdown_snapshots/*.md
 
 # Virtual environments
 .venv

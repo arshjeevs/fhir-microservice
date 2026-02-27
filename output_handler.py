@@ -2,7 +2,7 @@ import os
 import json
 import pandas as pd
 
-OUTPUT_DIR = "NHA001_Output" 
+OUTPUT_DIR = "NHA384_Output" 
 os.makedirs(OUTPUT_DIR, exist_ok=True)
 
 def save_fhir_json(fhir_bundle: dict, original_filename: str) -> str:
@@ -40,6 +40,38 @@ def generate_mapping_excel(extracted_data: dict, fhir_bundle: dict, original_fil
     patient_name = extracted_data.get("patient_name")
     if patient_name:
         add_mapping_row("Patient Name", patient_name, "Patient", "Patient.name.text")
+
+    patient_id = extracted_data.get("patient_id")
+    if patient_id:
+        add_mapping_row("Patient ID", patient_id, "Patient", "Patient.identifier.value")
+
+    patient_gender = extracted_data.get("patient_gender")
+    if patient_gender:
+        add_mapping_row("Patient Gender", patient_gender, "Patient", "Patient.gender")
+
+    patient_age = extracted_data.get("patient_age")
+    if patient_age:
+        add_mapping_row("Patient Age", patient_age, "Patient", "Patient.extension:patient-age.valueString")
+
+    patient_dob = extracted_data.get("patient_dob")
+    if patient_dob:
+        add_mapping_row("Patient DOB", patient_dob, "Patient", "Patient.birthDate")
+
+    provider_name = extracted_data.get("provider_name")
+    if provider_name:
+        add_mapping_row("Provider Name", provider_name, "Composition/Claim", "Composition.author.display & Claim.provider.display")
+
+    hospital_name = extracted_data.get("hospital_name")
+    if hospital_name:
+        add_mapping_row("Hospital Name", hospital_name, "Organization", "Organization.name")
+
+    admission_date = extracted_data.get("admission_date")
+    if admission_date:
+        add_mapping_row("Admission Date", admission_date, "Composition", "Composition.event.period.start")
+
+    discharge_date = extracted_data.get("discharge_date")
+    if discharge_date:
+        add_mapping_row("Discharge Date", discharge_date, "Composition", "Composition.event.period.end")
         
     # 2. Map Chief Complaints
     complaints = extracted_data.get("chief_complaints", list())
