@@ -1,0 +1,235 @@
+{
+    "resourceType": "Bundle",
+    "id": "a8ab98ff-80a0-4e2d-a9bd-93ae01083490",
+    "type": "collection",
+    "timestamp": "2026-02-27T03:33:44.940747+00:00",
+    "entry": [
+        {
+            "fullUrl": "urn:uuid:3cc486be-d260-4440-a8b3-e29fbe518cb4",
+            "resource": {
+                "resourceType": "Patient",
+                "id": "3cc486be-d260-4440-a8b3-e29fbe518cb4",
+                "text": {
+                    "status": "generated",
+                    "div": "<div xmlns='http://www.w3.org/1999/xhtml'><p>Unknown Patient</p></div>"
+                },
+                "name": [
+                    {
+                        "text": "Unknown Patient"
+                    }
+                ],
+                "gender": "male",
+                "extension": [
+                    {
+                        "url": "http://hl7.org/fhir/StructureDefinition/patient-age",
+                        "valueString": "2.8 Yr"
+                    }
+                ]
+            }
+        },
+        {
+            "fullUrl": "urn:uuid:c2c5b4a2-caab-43a1-9be0-bd81883852b6",
+            "resource": {
+                "resourceType": "Organization",
+                "id": "c2c5b4a2-caab-43a1-9be0-bd81883852b6",
+                "name": "Centre for Development of Advanced Computing"
+            }
+        },
+        {
+            "fullUrl": "urn:uuid:d904803c-2a9b-40a9-bbc2-076d430ebdff",
+            "resource": {
+                "resourceType": "Condition",
+                "id": "d904803c-2a9b-40a9-bbc2-076d430ebdff",
+                "text": {
+                    "status": "generated",
+                    "div": "<div xmlns='http://www.w3.org/1999/xhtml'><p>Condition: FULLTERM/38WKS/VACCUM ASSISTED VAGINAL DELIVERY/CIAB/3300GM/CLEAR LIQUOR/AGA</p></div>"
+                },
+                "subject": {
+                    "reference": "urn:uuid:3cc486be-d260-4440-a8b3-e29fbe518cb4"
+                },
+                "code": {
+                    "text": "FULLTERM/38WKS/VACCUM ASSISTED VAGINAL DELIVERY/CIAB/3300GM/CLEAR LIQUOR/AGA"
+                },
+                "clinicalStatus": {
+                    "coding": [
+                        {
+                            "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+                            "code": "active",
+                            "display": "Active"
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "fullUrl": "urn:uuid:4b56de79-1cda-4d60-a010-823adbaba979",
+            "resource": {
+                "resourceType": "Observation",
+                "id": "4b56de79-1cda-4d60-a010-823adbaba979",
+                "text": {
+                    "status": "generated",
+                    "div": "<div xmlns='http://www.w3.org/1999/xhtml'><p>BLOOD GROUPING ABO and RhD: B</p></div>"
+                },
+                "status": "final",
+                "subject": {
+                    "reference": "urn:uuid:3cc486be-d260-4440-a8b3-e29fbe518cb4"
+                },
+                "code": {
+                    "text": "BLOOD GROUPING ABO and RhD"
+                },
+                "effectiveDateTime": "2026-02-27T03:33:44.940747+00:00",
+                "performer": [
+                    {
+                        "display": "Clinical Laboratory"
+                    }
+                ],
+                "valueString": "B"
+            }
+        },
+        {
+            "fullUrl": "urn:uuid:90473bbe-5c89-4a5d-9f95-5dbb490a04b4",
+            "resource": {
+                "resourceType": "Observation",
+                "id": "90473bbe-5c89-4a5d-9f95-5dbb490a04b4",
+                "text": {
+                    "status": "generated",
+                    "div": "<div xmlns='http://www.w3.org/1999/xhtml'><p>RH Type: Positive</p></div>"
+                },
+                "status": "final",
+                "subject": {
+                    "reference": "urn:uuid:3cc486be-d260-4440-a8b3-e29fbe518cb4"
+                },
+                "code": {
+                    "text": "RH Type"
+                },
+                "effectiveDateTime": "2026-02-27T03:33:44.940747+00:00",
+                "performer": [
+                    {
+                        "display": "Clinical Laboratory"
+                    }
+                ],
+                "valueString": "Positive"
+            }
+        },
+        {
+            "fullUrl": "urn:uuid:e57bd2b8-0dc3-4d67-bfad-631a906de24e",
+            "resource": {
+                "resourceType": "Composition",
+                "id": "e57bd2b8-0dc3-4d67-bfad-631a906de24e",
+                "text": {
+                    "status": "generated",
+                    "div": "<div xmlns='http://www.w3.org/1999/xhtml'><h1>Discharge Summary</h1></div>"
+                },
+                "status": "final",
+                "type": {
+                    "coding": [
+                        {
+                            "system": "http://snomed.info/sct",
+                            "code": "373942005",
+                            "display": "Discharge Summary"
+                        }
+                    ]
+                },
+                "subject": {
+                    "reference": "urn:uuid:3cc486be-d260-4440-a8b3-e29fbe518cb4"
+                },
+                "date": "2026-02-27T03:33:44.940747+00:00",
+                "title": "Discharge Summary",
+                "author": [
+                    {
+                        "display": "Extracted via GenAI Microservice"
+                    }
+                ],
+                "section": [
+                    {
+                        "title": "Chief Complaints",
+                        "code": {
+                            "coding": [
+                                {
+                                    "system": "http://snomed.info/sct",
+                                    "code": "422843007",
+                                    "display": "Chief complaint section"
+                                }
+                            ]
+                        },
+                        "entry": [
+                            {
+                                "reference": "urn:uuid:d904803c-2a9b-40a9-bbc2-076d430ebdff"
+                            }
+                        ]
+                    },
+                    {
+                        "title": "Investigations",
+                        "code": {
+                            "coding": [
+                                {
+                                    "system": "http://snomed.info/sct",
+                                    "code": "371530004",
+                                    "display": "Clinical consultation report"
+                                }
+                            ]
+                        },
+                        "entry": [
+                            {
+                                "reference": "urn:uuid:4b56de79-1cda-4d60-a010-823adbaba979"
+                            },
+                            {
+                                "reference": "urn:uuid:90473bbe-5c89-4a5d-9f95-5dbb490a04b4"
+                            }
+                        ]
+                    }
+                ],
+                "custodian": {
+                    "reference": "urn:uuid:c2c5b4a2-caab-43a1-9be0-bd81883852b6"
+                }
+            }
+        },
+        {
+            "fullUrl": "urn:uuid:59a2a0c1-9c79-49f1-b548-6f209d551cdd",
+            "resource": {
+                "resourceType": "Claim",
+                "id": "59a2a0c1-9c79-49f1-b548-6f209d551cdd",
+                "text": {
+                    "status": "generated",
+                    "div": "<div xmlns='http://www.w3.org/1999/xhtml'><p>Preauthorization Claim</p></div>"
+                },
+                "status": "active",
+                "type": {
+                    "coding": [
+                        {
+                            "system": "http://terminology.hl7.org/CodeSystem/claim-type",
+                            "code": "institutional",
+                            "display": "Institutional"
+                        }
+                    ]
+                },
+                "use": "preauthorization",
+                "patient": {
+                    "reference": "urn:uuid:3cc486be-d260-4440-a8b3-e29fbe518cb4"
+                },
+                "created": "2026-02-27T03:33:44.940747+00:00",
+                "provider": {
+                    "display": "Centre for Development of Advanced Computing"
+                },
+                "priority": {
+                    "coding": [
+                        {
+                            "system": "http://terminology.hl7.org/CodeSystem/processpriority",
+                            "code": "normal",
+                            "display": "Normal"
+                        }
+                    ]
+                },
+                "insurance": [
+                    {
+                        "sequence": 1,
+                        "focal": true,
+                        "coverage": {
+                            "display": "Primary Insurance Coverage"
+                        }
+                    }
+                ]
+            }
+        }
+    ]
+}

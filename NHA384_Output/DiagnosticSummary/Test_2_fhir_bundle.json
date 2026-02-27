@@ -1,0 +1,464 @@
+{
+    "resourceType": "Bundle",
+    "id": "320af85e-8ea4-4a04-9eb3-bc7d013fbce7",
+    "type": "collection",
+    "timestamp": "2026-02-27T03:34:26.721882+00:00",
+    "entry": [
+        {
+            "fullUrl": "urn:uuid:53b9cb28-8421-4bad-ba14-275e9ff5c8cf",
+            "resource": {
+                "resourceType": "Patient",
+                "id": "53b9cb28-8421-4bad-ba14-275e9ff5c8cf",
+                "text": {
+                    "status": "generated",
+                    "div": "<div xmlns='http://www.w3.org/1999/xhtml'><p>anonymous</p></div>"
+                },
+                "name": [
+                    {
+                        "text": "anonymous"
+                    }
+                ],
+                "gender": "female",
+                "extension": [
+                    {
+                        "url": "http://hl7.org/fhir/StructureDefinition/patient-age",
+                        "valueString": "25 Yr"
+                    }
+                ]
+            }
+        },
+        {
+            "fullUrl": "urn:uuid:df3fdd1b-c4e0-4e6d-859f-a283e92a76e4",
+            "resource": {
+                "resourceType": "Organization",
+                "id": "df3fdd1b-c4e0-4e6d-859f-a283e92a76e4",
+                "name": "Department of Pathology And Lab Medicine"
+            }
+        },
+        {
+            "fullUrl": "urn:uuid:0b53cc9d-7427-40e4-835c-00e2a35bca21",
+            "resource": {
+                "resourceType": "Condition",
+                "id": "0b53cc9d-7427-40e4-835c-00e2a35bca21",
+                "text": {
+                    "status": "generated",
+                    "div": "<div xmlns='http://www.w3.org/1999/xhtml'><p>Condition: Secondary infertility</p></div>"
+                },
+                "subject": {
+                    "reference": "urn:uuid:53b9cb28-8421-4bad-ba14-275e9ff5c8cf"
+                },
+                "code": {
+                    "text": "Secondary infertility"
+                },
+                "clinicalStatus": {
+                    "coding": [
+                        {
+                            "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+                            "code": "active",
+                            "display": "Active"
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "fullUrl": "urn:uuid:51d57def-0747-4622-8da3-854a5c716a25",
+            "resource": {
+                "resourceType": "Condition",
+                "id": "51d57def-0747-4622-8da3-854a5c716a25",
+                "text": {
+                    "status": "generated",
+                    "div": "<div xmlns='http://www.w3.org/1999/xhtml'><p>Condition: Cervix deviated to right, bleeding through os</p></div>"
+                },
+                "subject": {
+                    "reference": "urn:uuid:53b9cb28-8421-4bad-ba14-275e9ff5c8cf"
+                },
+                "code": {
+                    "text": "Cervix deviated to right, bleeding through os"
+                },
+                "clinicalStatus": {
+                    "coding": [
+                        {
+                            "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+                            "code": "active",
+                            "display": "Active"
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "fullUrl": "urn:uuid:e8020ce3-d795-4e11-8647-15543cdbbf7f",
+            "resource": {
+                "resourceType": "Condition",
+                "id": "e8020ce3-d795-4e11-8647-15543cdbbf7f",
+                "text": {
+                    "status": "generated",
+                    "div": "<div xmlns='http://www.w3.org/1999/xhtml'><p>Condition: Inflammatory smear with Shift in flora suggestive of bacterial vaginosis</p></div>"
+                },
+                "subject": {
+                    "reference": "urn:uuid:53b9cb28-8421-4bad-ba14-275e9ff5c8cf"
+                },
+                "code": {
+                    "text": "Inflammatory smear with Shift in flora suggestive of bacterial vaginosis"
+                },
+                "clinicalStatus": {
+                    "coding": [
+                        {
+                            "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+                            "code": "active",
+                            "display": "Active"
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "fullUrl": "urn:uuid:c972dbb0-c26c-44f5-859f-41d98e46d5ac",
+            "resource": {
+                "resourceType": "Condition",
+                "id": "c972dbb0-c26c-44f5-859f-41d98e46d5ac",
+                "text": {
+                    "status": "generated",
+                    "div": "<div xmlns='http://www.w3.org/1999/xhtml'><p>Condition: cervix atrophied, something coming out of vagina</p></div>"
+                },
+                "subject": {
+                    "reference": "urn:uuid:53b9cb28-8421-4bad-ba14-275e9ff5c8cf"
+                },
+                "code": {
+                    "text": "cervix atrophied, something coming out of vagina"
+                },
+                "clinicalStatus": {
+                    "coding": [
+                        {
+                            "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+                            "code": "active",
+                            "display": "Active"
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "fullUrl": "urn:uuid:e735f03e-7804-40ad-9d25-52d9ef81e22a",
+            "resource": {
+                "resourceType": "Condition",
+                "id": "e735f03e-7804-40ad-9d25-52d9ef81e22a",
+                "text": {
+                    "status": "generated",
+                    "div": "<div xmlns='http://www.w3.org/1999/xhtml'><p>Condition: Complian of lower abdominal pain with irregular menses</p></div>"
+                },
+                "subject": {
+                    "reference": "urn:uuid:53b9cb28-8421-4bad-ba14-275e9ff5c8cf"
+                },
+                "code": {
+                    "text": "Complian of lower abdominal pain with irregular menses"
+                },
+                "clinicalStatus": {
+                    "coding": [
+                        {
+                            "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+                            "code": "active",
+                            "display": "Active"
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "fullUrl": "urn:uuid:fffb5db1-f295-4a6f-8b3e-10d42a86d016",
+            "resource": {
+                "resourceType": "Condition",
+                "id": "fffb5db1-f295-4a6f-8b3e-10d42a86d016",
+                "text": {
+                    "status": "generated",
+                    "div": "<div xmlns='http://www.w3.org/1999/xhtml'><p>Condition: Known case of inferior wall MI, Currently presented with generalised body swelling and shortness of breath</p></div>"
+                },
+                "subject": {
+                    "reference": "urn:uuid:53b9cb28-8421-4bad-ba14-275e9ff5c8cf"
+                },
+                "code": {
+                    "text": "Known case of inferior wall MI, Currently presented with generalised body swelling and shortness of breath"
+                },
+                "clinicalStatus": {
+                    "coding": [
+                        {
+                            "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+                            "code": "active",
+                            "display": "Active"
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "fullUrl": "urn:uuid:e2335737-6917-4b33-8979-fabc736e06d5",
+            "resource": {
+                "resourceType": "Observation",
+                "id": "e2335737-6917-4b33-8979-fabc736e06d5",
+                "text": {
+                    "status": "generated",
+                    "div": "<div xmlns='http://www.w3.org/1999/xhtml'><p>Liquid Based Cytology: Negative for intraepithelial lesion or malignancy</p></div>"
+                },
+                "status": "final",
+                "subject": {
+                    "reference": "urn:uuid:53b9cb28-8421-4bad-ba14-275e9ff5c8cf"
+                },
+                "code": {
+                    "text": "Liquid Based Cytology"
+                },
+                "effectiveDateTime": "2026-02-27T03:34:26.721882+00:00",
+                "performer": [
+                    {
+                        "display": "Clinical Laboratory"
+                    }
+                ],
+                "valueString": "Negative for intraepithelial lesion or malignancy"
+            }
+        },
+        {
+            "fullUrl": "urn:uuid:da357626-d3a0-4617-9f8b-d558f54fd7b8",
+            "resource": {
+                "resourceType": "Observation",
+                "id": "da357626-d3a0-4617-9f8b-d558f54fd7b8",
+                "text": {
+                    "status": "generated",
+                    "div": "<div xmlns='http://www.w3.org/1999/xhtml'><p>Liquid Based Cytology: Negative for intraepithelial lesion or malignancy with scant cellularity</p></div>"
+                },
+                "status": "final",
+                "subject": {
+                    "reference": "urn:uuid:53b9cb28-8421-4bad-ba14-275e9ff5c8cf"
+                },
+                "code": {
+                    "text": "Liquid Based Cytology"
+                },
+                "effectiveDateTime": "2026-02-27T03:34:26.721882+00:00",
+                "performer": [
+                    {
+                        "display": "Clinical Laboratory"
+                    }
+                ],
+                "valueString": "Negative for intraepithelial lesion or malignancy with scant cellularity"
+            }
+        },
+        {
+            "fullUrl": "urn:uuid:f0d1c664-200e-4316-9287-67482368a2ad",
+            "resource": {
+                "resourceType": "Observation",
+                "id": "f0d1c664-200e-4316-9287-67482368a2ad",
+                "text": {
+                    "status": "generated",
+                    "div": "<div xmlns='http://www.w3.org/1999/xhtml'><p>Liquid Based Cytology: Inflammatory smear with Shift in flora suggestive of bacterial vaginosis</p></div>"
+                },
+                "status": "final",
+                "subject": {
+                    "reference": "urn:uuid:53b9cb28-8421-4bad-ba14-275e9ff5c8cf"
+                },
+                "code": {
+                    "text": "Liquid Based Cytology"
+                },
+                "effectiveDateTime": "2026-02-27T03:34:26.721882+00:00",
+                "performer": [
+                    {
+                        "display": "Clinical Laboratory"
+                    }
+                ],
+                "valueString": "Inflammatory smear with Shift in flora suggestive of bacterial vaginosis"
+            }
+        },
+        {
+            "fullUrl": "urn:uuid:a0f6b66a-9a9e-4743-9b9d-4671d396baa7",
+            "resource": {
+                "resourceType": "Observation",
+                "id": "a0f6b66a-9a9e-4743-9b9d-4671d396baa7",
+                "text": {
+                    "status": "generated",
+                    "div": "<div xmlns='http://www.w3.org/1999/xhtml'><p>Fine Needle Aspiration Cytology (FNAC): Epidermal Inclusion Cyst</p></div>"
+                },
+                "status": "final",
+                "subject": {
+                    "reference": "urn:uuid:53b9cb28-8421-4bad-ba14-275e9ff5c8cf"
+                },
+                "code": {
+                    "text": "Fine Needle Aspiration Cytology (FNAC)"
+                },
+                "effectiveDateTime": "2026-02-27T03:34:26.721882+00:00",
+                "performer": [
+                    {
+                        "display": "Clinical Laboratory"
+                    }
+                ],
+                "valueString": "Epidermal Inclusion Cyst"
+            }
+        },
+        {
+            "fullUrl": "urn:uuid:e7d5b8ad-33e7-4b8c-a100-6b4c08060a87",
+            "resource": {
+                "resourceType": "Observation",
+                "id": "e7d5b8ad-33e7-4b8c-a100-6b4c08060a87",
+                "text": {
+                    "status": "generated",
+                    "div": "<div xmlns='http://www.w3.org/1999/xhtml'><p>Exfoliative Cytology: Negative for malignancy</p></div>"
+                },
+                "status": "final",
+                "subject": {
+                    "reference": "urn:uuid:53b9cb28-8421-4bad-ba14-275e9ff5c8cf"
+                },
+                "code": {
+                    "text": "Exfoliative Cytology"
+                },
+                "effectiveDateTime": "2026-02-27T03:34:26.721882+00:00",
+                "performer": [
+                    {
+                        "display": "Clinical Laboratory"
+                    }
+                ],
+                "valueString": "Negative for malignancy"
+            }
+        },
+        {
+            "fullUrl": "urn:uuid:7160bdf8-fe28-48b4-aa9c-c6f2779054a3",
+            "resource": {
+                "resourceType": "Composition",
+                "id": "7160bdf8-fe28-48b4-aa9c-c6f2779054a3",
+                "text": {
+                    "status": "generated",
+                    "div": "<div xmlns='http://www.w3.org/1999/xhtml'><h1>Diagnostic Report</h1></div>"
+                },
+                "status": "final",
+                "type": {
+                    "coding": [
+                        {
+                            "system": "http://snomed.info/sct",
+                            "code": "721981007",
+                            "display": "Diagnostic studies report"
+                        }
+                    ]
+                },
+                "subject": {
+                    "reference": "urn:uuid:53b9cb28-8421-4bad-ba14-275e9ff5c8cf"
+                },
+                "date": "2026-02-27T03:34:26.721882+00:00",
+                "title": "Diagnostic Report",
+                "author": [
+                    {
+                        "display": "Extracted via GenAI Microservice"
+                    }
+                ],
+                "section": [
+                    {
+                        "title": "Chief Complaints",
+                        "code": {
+                            "coding": [
+                                {
+                                    "system": "http://snomed.info/sct",
+                                    "code": "422843007",
+                                    "display": "Chief complaint section"
+                                }
+                            ]
+                        },
+                        "entry": [
+                            {
+                                "reference": "urn:uuid:0b53cc9d-7427-40e4-835c-00e2a35bca21"
+                            },
+                            {
+                                "reference": "urn:uuid:51d57def-0747-4622-8da3-854a5c716a25"
+                            },
+                            {
+                                "reference": "urn:uuid:e8020ce3-d795-4e11-8647-15543cdbbf7f"
+                            },
+                            {
+                                "reference": "urn:uuid:c972dbb0-c26c-44f5-859f-41d98e46d5ac"
+                            },
+                            {
+                                "reference": "urn:uuid:e735f03e-7804-40ad-9d25-52d9ef81e22a"
+                            },
+                            {
+                                "reference": "urn:uuid:fffb5db1-f295-4a6f-8b3e-10d42a86d016"
+                            }
+                        ]
+                    },
+                    {
+                        "title": "Investigations",
+                        "code": {
+                            "coding": [
+                                {
+                                    "system": "http://snomed.info/sct",
+                                    "code": "371530004",
+                                    "display": "Clinical consultation report"
+                                }
+                            ]
+                        },
+                        "entry": [
+                            {
+                                "reference": "urn:uuid:e2335737-6917-4b33-8979-fabc736e06d5"
+                            },
+                            {
+                                "reference": "urn:uuid:da357626-d3a0-4617-9f8b-d558f54fd7b8"
+                            },
+                            {
+                                "reference": "urn:uuid:f0d1c664-200e-4316-9287-67482368a2ad"
+                            },
+                            {
+                                "reference": "urn:uuid:a0f6b66a-9a9e-4743-9b9d-4671d396baa7"
+                            },
+                            {
+                                "reference": "urn:uuid:e7d5b8ad-33e7-4b8c-a100-6b4c08060a87"
+                            }
+                        ]
+                    }
+                ],
+                "custodian": {
+                    "reference": "urn:uuid:df3fdd1b-c4e0-4e6d-859f-a283e92a76e4"
+                }
+            }
+        },
+        {
+            "fullUrl": "urn:uuid:4477dd75-677e-43ad-8e45-08a4acc08819",
+            "resource": {
+                "resourceType": "Claim",
+                "id": "4477dd75-677e-43ad-8e45-08a4acc08819",
+                "text": {
+                    "status": "generated",
+                    "div": "<div xmlns='http://www.w3.org/1999/xhtml'><p>Preauthorization Claim</p></div>"
+                },
+                "status": "active",
+                "type": {
+                    "coding": [
+                        {
+                            "system": "http://terminology.hl7.org/CodeSystem/claim-type",
+                            "code": "institutional",
+                            "display": "Institutional"
+                        }
+                    ]
+                },
+                "use": "preauthorization",
+                "patient": {
+                    "reference": "urn:uuid:53b9cb28-8421-4bad-ba14-275e9ff5c8cf"
+                },
+                "created": "2026-02-27T03:34:26.721882+00:00",
+                "provider": {
+                    "display": "Department of Pathology And Lab Medicine"
+                },
+                "priority": {
+                    "coding": [
+                        {
+                            "system": "http://terminology.hl7.org/CodeSystem/processpriority",
+                            "code": "normal",
+                            "display": "Normal"
+                        }
+                    ]
+                },
+                "insurance": [
+                    {
+                        "sequence": 1,
+                        "focal": true,
+                        "coverage": {
+                            "display": "Primary Insurance Coverage"
+                        }
+                    }
+                ]
+            }
+        }
+    ]
+}
